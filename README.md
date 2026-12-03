@@ -2,6 +2,9 @@
 
 은행 서비스 백엔드: FastAPI + SQLAlchemy(async) + PostgreSQL + Alembic
 
+> **같은 허브에 붙는 은행을 두 각도로 만들었습니다.** 이 저장소는 **제품 · 운영편**입니다 — React 앱, MCP 로만 은행을 다루는 에이전트, 은행이 검증하는 승인 토큰 · FDS, 운영 배포, 운영 [ClearingHub](https://github.com/jjh7757/clearing-hub) 참가와 정산 대사.
+> **에이전트 안전 · 평가편**은 [langgraph_mini](https://github.com/jjh7757/langgraph_mini)입니다 — 장애 7가지 × 100번 주입과 설계를 뺀 판 비교로 중복 출금 · 틀린 안내 0 을 숫자로 확인했습니다.
+
 ## 문서
 
 | 문서 | 내용 |
