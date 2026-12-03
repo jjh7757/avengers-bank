@@ -1,3 +1,5 @@
+> **보관된 저장소(2026-12-03).** 이 뼈대는 은행 AI 에이전트 프로젝트 <https://github.com/jjh7757/langgraph_mini> 의 `bank/` 로 이어졌습니다(계좌 · 이체 · 카드 · 청구서 · 다른 은행 이체 구현). 설계 문서는 그쪽 `bank/docs/initial-design-avengers-bank/` 에도 있습니다.
+
 # AvengersBank
 
 은행 서비스 백엔드: FastAPI + SQLAlchemy(async) + PostgreSQL + Alembic
